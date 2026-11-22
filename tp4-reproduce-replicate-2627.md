@@ -1,6 +1,7 @@
 # Lab session #4: Towards reproducing and replicating results (REP 2026-2027)
 
-*Update: due to canceling of some sessions, the instructions (including deliverables) have been edited. The spirit remains: re-visiting an hopefully interesting contribution, reproducing as much as you can the original results, findings, and conclusions, and exploring possible replications. Contrary to previous years, we will only design replications (though "small" replications can be of course done, but are optional).*
+*Update: due to canceling of some sessions, the instructions (including deliverables) have been edited. The spirit remains: having fun and learning, re-visiting an hopefully interesting contribution, reproducing as much as you can the original results, findings, and conclusions, and exploring possible replications. Contrary to previous years, we will only design replications (though "small" replications can be of course done, but are optional).
+I recommend to spend 6 hours of lab sessions for the reproduction, and the replication effort/design in 2 hours of lab sessions (of course, extra-work might be needed outside the pure lab sessions)*
 
 You have chosen one paper (see the [README](README.md) or you have discussed with me the inclusion of another paper). The goal now is to:
 
@@ -115,3 +116,8 @@ deviation that would indicate some "fragility" of the original findings/results.
 * the replication protocol: variability factors (values, rationale, constraints, feature model),
   hypotheses and expected results;
 * the AI usage statement in your README.
+
+The deliverables will be through a git. 
+There is a template (see tp4-template.md) to fill!
+
+Deadline: 18 december 2026
