@@ -37,7 +37,7 @@
 
 
 * Lab session #4 Towards reproducing and replicating results (of one of the papers below)
-  - instructions: [tp4-reproduce-replicate-2627.md](tp4-reproduce-replicate-2627.md) including how to deliver your repo/report on reproducing and replicating results... This year, the focus is mainly on reproducing while the replication effort is "only" a design of what is possible and worth exploring.
+  - instructions: [tp4-reproduce-replicate-2627.md](tp4-reproduce-replicate-2627.md) including how to deliver your repo/report on reproducing and replicating results... This year, owing to student mobilizations over bad conditions in higher education, research, and high schools, among other issues in France, the main focus will be on reproduction. Replication is less considered and remains at the exploratory design stage for identifying what is feasible and worth pursuing (it's still super interesting to do so!).
 
 
 
