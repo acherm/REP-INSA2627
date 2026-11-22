@@ -37,10 +37,8 @@
 
 
 * Lab session #4 Towards reproducing and replicating results (of one of the papers below)
-  - instructions: [tp4-reproduce-replicate-2627.md](tp4-reproduce-replicate-2627.md)
+  - instructions: [tp4-reproduce-replicate-2627.md](tp4-reproduce-replicate-2627.md) including how to deliver your repo/report on reproducing and replicating results... This year, the focus is mainly on reproducing while the replication effort is "only" a design of what is possible and worth exploring.
 
-
-* Lab sessions #5 Instructions to report on reproducing and replicating results
 
 
 ## Papers to reproduce and replicate (choose 1 out of N)
