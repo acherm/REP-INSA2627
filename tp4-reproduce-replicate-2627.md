@@ -77,6 +77,10 @@ analyses, using the original code and data when available.
   parameters, or other variations? Also describe the challenges you faced (unclear code,
   undocumented parameters, data inconsistencies) and how you overcome them.
 
+Advice: ideally, reproducing a study involves reproducing all original experiments. But it can be highly costly (from a computational point of view) and/or requires significant engineering effort. Hence a strategy is to reduce the dimensionality of the experimental space and only consider a subset/sample of experiments, hopefully representative and of high quality. 
+In general, it is a good approach to first operate over a sample, and then iterate until covering all experiments. 
+For this work, I advice to follow this approach since we're limited in time. In a nutshell, start with a small subset of the experiments, reproduce, get results, check findings, and iterate. 
+
 **Conclude: is it reproducible?** In a nutshell, do you confirm the original results, to what degree, and
 which factors explain the differences?
 
