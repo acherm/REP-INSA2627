@@ -17,9 +17,10 @@ You have chosen one paper (see the [README](README.md) or you have discussed wit
 * **From Step 3 on, you can be *assisted* by AI** (e.g. to set up the environment, write
   scripts). But you remain responsible for what is produced: understand and check it end
   to end, and be able to review and explain any step (any command, line of code or
-  configuration). Declare the usage in your README: tool, model, what for, and what you
+  configuration). In particular, **don't use AI to write your report and to interpret results: explain in your own words**.
+  Declare the usage in your README: tool, model, what for, and what you
   checked.
-
+  
 ## (Step 1) Read and analyze the paper (AI-free)
 
 Understand the context, domain and scope first: read the abstract, introduction and conclusion to
